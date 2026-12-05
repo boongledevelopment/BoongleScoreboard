@@ -1,0 +1,21 @@
+name: BoongleScoreboard
+version: '${project.version}'
+main: com.boongle.scoreboard.BoongleScoreboardPlugin
+api-version: '1.18'
+authors: [Boongle]
+softdepend: [PlaceholderAPI]
+description: Customizable sidebar scoreboard with resource-pack title support, toggleable sidebar numbers, and PlaceholderAPI integration.
+
+commands:
+  boonglescoreboard:
+    description: Manage BoongleScoreboard.
+    usage: /boonglescoreboard <reload|toggle|togglenumbers|help>
+    aliases: [bsb, sb, scoreboard]
+
+permissions:
+  boonglescoreboard.use:
+    description: Allows toggling your own scoreboard visibility.
+    default: true
+  boonglescoreboard.admin:
+    description: Allows reloading and managing BoongleScoreboard.
+    default: op

@@ -1,0 +1,32 @@
+# ============================================================
+# BoongleScoreboard Configuration
+# Supports legacy (&f, &l, etc.), Hex (&#RRGGBB), and Unicode glyphs for custom texture packs
+# ============================================================
+
+general:
+  # Automatically insert new config keys on startup/reload without losing existing values
+  auto-update-config: true
+  # Enable or disable the scoreboard globally
+  enabled: true
+  # Refresh interval in ticks (20 ticks = 1 second)
+  update-interval-ticks: 20
+
+scoreboard:
+  # Hide the red sidebar numbers (1, 2, 3, 4, 5...) on Paper/Purpur 1.20.3+
+  hide-numbers: true
+  # Animated or static title frames (supports custom resource-pack Unicode glyphs & hex colors)
+  title-frames:
+    - "&#F97316&lBOONGLE NETWORK"
+  # Interval in ticks to cycle through title-frames (ignored if only 1 frame is configured)
+  title-animation-ticks: 20
+  # Default scoreboard lines (no placeholders by default; PlaceholderAPI %...% is supported if added)
+  lines:
+    - "&8&m--------------------"
+    - "&#F97316&lWelcome!"
+    - "&fServer: &#F97316Survival"
+    - "&fVersion: &#F973161.18 - 1.21.x"
+    - " "
+    - "&#F97316&lLinks"
+    - "&fWebsite: &#F97316boongle.dev"
+    - "&fStore: &#F97316store.boongle.dev"
+    - "&8&m--------------------"

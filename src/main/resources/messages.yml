@@ -1,0 +1,23 @@
+# ============================================================
+# BoongleScoreboard Messages
+# Supports legacy (&f, &l, etc.) and Hex (&#RRGGBB) color codes
+# ============================================================
+
+prefix: "&#F97316&lBoongleScoreboard &8» &r"
+
+no-permission: "{prefix}&cYou do not have permission to do that."
+player-only: "{prefix}&cThis command can only be executed by a player."
+toggle-shown: "{prefix}&fYour scoreboard is now &#22C55EShown&f."
+toggle-hidden: "{prefix}&fYour scoreboard is now &cHidden&f."
+
+admin:
+  reload-success: "{prefix}&fConfiguration and messages &#F97316reloaded successfully&f!"
+  numbers-hidden: "{prefix}&fScoreboard sidebar numbers are now &#F97316Hidden&f."
+  numbers-shown: "{prefix}&fScoreboard sidebar numbers are now &#F97316Visible&f."
+  help:
+    - "&8&m----------------------------------------"
+    - "&#F97316&lBoongleScoreboard &fCommands"
+    - "&#F97316/sb toggle &8- &fShow or hide your scoreboard"
+    - "&#F97316/sb togglenumbers &8- &fToggle sidebar numbers (1, 2, 3...)"
+    - "&#F97316/sb reload &8- &fReload config & messages"
+    - "&8&m----------------------------------------"
